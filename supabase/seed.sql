@@ -1,0 +1,10 @@
+-- CuidaPet - seed
+-- Intencionalmente sem usuários fictícios.
+-- Usuários devem ser criados pelo Supabase Auth para que profiles e
+-- provider_profiles sejam gerados pelos triggers com UUIDs reais.
+--
+-- Depois de criar um prestador de teste e aprová-lo como admin, cadastre
+-- serviços em provider_services e altere provider_profiles para:
+--   verification_status = 'aprovado'
+--   is_verified = true
+--   is_available = true
